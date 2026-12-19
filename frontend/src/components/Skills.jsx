@@ -1,29 +1,76 @@
+import {
+  SiPython,
+  SiJavascript,
+  SiHtml5,
+  SiReact,
+  SiFastapi,
+  SiMysql,
+  SiSqlalchemy,
+  SiJsonwebtokens,
+  SiGit,
+  SiGithub,
+  SiGooglegemini,
+  SiOllama,
+  SiSocketdotio,
+} from "react-icons/si";
 
+import {
+  FaCss3Alt,
+  FaCode,
+  FaRobot,
+  FaMicrosoft,
+  FaGlobe,
+  FaLaptopCode,
+  FaCogs,
+} from "react-icons/fa";
 const skillGroups = [
   {
     title: "Programming Languages",
-    description: "Languages I use to develop web applications and application logic.",
-    skills: ["Python", "JavaScript", "HTML5", "CSS3"],
+    description: "Languages I use to develop applications.",
+    skills: [
+      { name: "Python", icon: SiPython, color: "#3776AB" },
+      { name: "JavaScript", icon: SiJavascript, color: "#F7DF1E" },
+      { name: "HTML5", icon: SiHtml5, color: "#E34F26" },
+      { name: "CSS3", icon: FaCss3Alt, color: "#1572B6" },
+    ],
   },
   {
     title: "Frameworks & Development",
-    description: "Technologies used to build frontend and backend applications.",
-    skills: ["React", "FastAPI", "REST APIs", "WebSockets"],
+    description: "Tools for frontend and backend development.",
+    skills: [
+      { name: "React", icon: SiReact, color: "#61DAFB" },
+      { name: "FastAPI", icon: SiFastapi, color: "#009688" },
+      { name: "REST APIs", icon: null },
+      { name: "WebSockets", icon: SiSocketdotio, color: "#FFFFFF" },
+    ],
   },
   {
     title: "Database & Backend",
-    description: "Database handling, ORM and backend application functionality.",
-    skills: ["MySQL", "SQLAlchemy", "JWT Authentication"],
+    description: "Database management and backend technologies.",
+    skills: [
+      { name: "MySQL", icon: SiMysql, color: "#4479A1" },
+      { name: "SQLAlchemy", icon: SiSqlalchemy, color: "#D71F00" },
+      { name: "JWT", icon: SiJsonwebtokens, color: "#FFFFFF" },
+    ],
   },
   {
     title: "Developer Tools",
-    description: "Tools used for coding, development, version control and project management.",
-    skills: ["VS Code", "Git", "GitHub"],
+    description: "Tools for development and version control.",
+    skills: [
+      { name: "VS Code", icon: FaMicrosoft, color: "#007ACC" },
+      { name: "Git", icon: SiGit, color: "#F05032" },
+      { name: "GitHub", icon: SiGithub, color: "#FFFFFF" },
+    ],
   },
   {
     title: "AI Tools & Workflow",
-    description: "AI tools I use for research, coding assistance, debugging and development workflows.",
-    skills: ["ChatGPT", "Google Gemini", "Antigravity", "Ollama"],
+    description: "AI tools used in my development workflow.",
+    skills: [
+      { name: "ChatGPT", icon: FaCss3Alt, color: "#74AA9C" },
+      { name: "Google Gemini", icon: SiGooglegemini, color: "#8E75FF" },
+      { name: "Ollama", icon: SiOllama, color: "#FFFFFF" },
+      { name: "Antigravity", icon: null },
+    ],
   },
 ];
 
@@ -57,63 +104,72 @@ const strengths = [
 function Skills() {
   return (
     <section className="skills-section" aria-labelledby="skills-title">
-      {/* TECHNICAL SKILLS */}
+      {/* TECHNICAL STACK */}
+
       <div className="skills-heading" data-reveal>
-        <span className="section-eyebrow">
-          TECHNICAL SKILLS / 01
-        </span>
+        <span className="section-eyebrow">TECHNICAL STACK / 01</span>
 
         <h2 id="skills-title">
           Technologies I <span>Work With.</span>
         </h2>
 
         <p>
-          Technologies, development tools and AI-assisted workflows
-          I use to build, improve and maintain modern web applications.
+          A collection of technologies, frameworks and tools I use to design,
+          develop and build modern web applications.
         </p>
       </div>
 
-      <div className="skills-grid">
+      {/* TECHNOLOGY ICON GRID */}
+
+      <div className="skills-grid tech-icon-grid">
         {skillGroups.map((group, index) => (
           <article
-            className="skill-card"
+            className="tech-category"
             key={group.title}
             data-reveal
-            style={{ "--skill-index": index }}
-          >
-            <span className="skill-number">
-              {String(index + 1).padStart(2, "0")}
-            </span>
+            style={{ "--skill-index": index }}>
+            <div className="tech-category-heading">
+              <span className="tech-stack-number">
+                {String(index + 1).padStart(2, "0")}
+              </span>
 
-            <div className="skill-info">
-              <h3>{group.title}</h3>
-
-              <p className="skill-description">
-                {group.description}
-              </p>
-
-              <div className="skill-tags">
-                {group.skills.map((skill) => (
-                  <span className="skill-tag" key={skill}>
-                    {skill}
-                  </span>
-                ))}
+              <div>
+                <h3>{group.title}</h3>
+                <p>{group.description}</p>
               </div>
             </div>
 
-            <span className="skill-arrow" aria-hidden="true">
-              ↗
-            </span>
+            <div className="tech-icons">
+              {group.skills.map((skill) => {
+                const Icon = skill.icon;
+
+                return (
+                  <div
+                    className="tech-icon-item"
+                    key={skill.name}
+                    title={skill.name}>
+                    {Icon && (
+                      <Icon
+                        className="tech-brand-icon"
+                        style={{ color: skill.color }}
+                        aria-hidden="true"
+                      />
+                    )}
+
+                    <span>{skill.name}</span>
+                  </div>
+                );
+              })}
+            </div>
           </article>
         ))}
       </div>
 
       {/* DEVELOPMENT EXPERTISE */}
+
       <div className="development-focus" data-reveal>
         <div>
-          <span className="section-eyebrow">
-            DEVELOPMENT EXPERTISE / 02
-          </span>
+          <span className="section-eyebrow">DEVELOPMENT EXPERTISE / 02</span>
 
           <h2>
             What I <span>Build.</span>
@@ -133,21 +189,36 @@ function Skills() {
       </div>
 
       {/* DEVELOPMENT APPROACH */}
+
       <div className="strengths-section">
         <div className="skills-heading" data-reveal>
-          <span className="section-eyebrow">
-            MY APPROACH / 03
-          </span>
+          <span className="section-eyebrow">MY APPROACH / 03</span>
 
           <h2>
             Beyond the <span>Code.</span>
           </h2>
 
           <p>
-            Effective web development starts with understanding
-            the problem. I focus on clear requirements, practical
-            solutions and maintainable development.
+            Effective web development starts with understanding the problem. I
+            focus on clear requirements, practical solutions and maintainable
+            development.
           </p>
+        </div>
+        <div className="service-highlights">
+          <div className="service-highlight">
+            <FaGlobe />
+            <span>Business Websites</span>
+          </div>
+
+          <div className="service-highlight">
+            <FaLaptopCode />
+            <span>Custom Web Applications</span>
+          </div>
+
+          <div className="service-highlight">
+            <FaCogs />
+            <span>Workflow Automation</span>
+          </div>
         </div>
 
         <div className="about-strengths">
@@ -156,8 +227,7 @@ function Skills() {
               className="strength-card"
               key={item.title}
               data-reveal
-              style={{ "--skill-index": index }}
-            >
+              style={{ "--skill-index": index }}>
               <div className="strength-icon" aria-hidden="true">
                 {item.icon}
               </div>
