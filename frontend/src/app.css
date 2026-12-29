@@ -76,33 +76,37 @@
 
 /* GOLDEN THEME */
 [data-theme="golden"] {
-  --bg-primary: #100d08;
-  --bg-secondary: #19130b;
-  --bg-card: #21190e;
-  --bg-card-hover: #2b2011;
-  --bg-input: #19140d;
+  /* Surfaces */
+  --bg-primary: #ffffff;
+  --bg-secondary: #ffffff;
+  --bg-card: #ffffff;
+  --bg-card-hover: #f5f5f5;
+  --bg-input: #000000;
 
-  --text-primary: #fff5df;
-  --text-secondary: #d0bd98;
-  --text-muted: #a99572;
+  /* Text */
+  --text-primary: #000000;
+  --text-secondary: #000000;
+  --text-muted: #000000;
 
-  --accent-primary: #e6b85c;
-  --accent-secondary: #c58b32;
-  --accent-hover: #f0c875;
-  --accent-soft: rgba(230, 184, 92, 0.12);
+  /* Accent */
+  --accent-primary: #000000;
+  --accent-secondary: #000000;
+  --accent-hover: #cac3c3;
+  --accent-soft: rgb(0, 0, 0);
 
-  --border-primary: rgba(230, 184, 92, 0.12);
-  --border-strong: rgba(230, 184, 92, 0.22);
-  --border-hover: rgba(230, 184, 92, 0.4);
+  /* Borders */
+  --border-primary: rgb(0, 0, 0);
+  --border-strong: rgb(0, 0, 0);
+  --border-hover: rgba(136, 103, 103, 0.55);
 
-  --glass-bg: rgba(230, 184, 92, 0.05);
-  --glass-bg-hover: rgba(230, 184, 92, 0.09);
-  --glass-border: rgba(230, 184, 92, 0.15);
-  --glass-accent-bg: rgba(230, 184, 92, 0.18);
-  --glass-accent-bg-hover: rgba(230, 184, 92, 0.28);
-  --glass-accent-border: rgba(230, 184, 92, 0.5);
+  /* Glass */
+  --glass-bg: rgba(255, 255, 255, 0.75);
+  --glass-bg-hover: rgba(255, 255, 255, 0.95);
+  --glass-border: rgba(0, 0, 0, 0.12);
+  --glass-accent-bg: rgba(0, 0, 0, 0.05);
+  --glass-accent-bg-hover: rgb(231, 231, 231);
+  --glass-accent-border: rgb(0, 0, 0);
 }
-
 @media (min-width: 651px) {
   :root {
     --header-h: 82px;
@@ -3419,8 +3423,8 @@ footer p:hover {
 
 .strengths-section .strength-card {
   padding: 28px;
-  background: #121318;
-  border: 1px solid rgba(255, 255, 255, 0.07);
+
+  border: 1px solid rgb(219, 221, 230);
   border-radius: 18px;
 
   transition:
@@ -3430,7 +3434,7 @@ footer p:hover {
 
 .strengths-section .strength-card:hover {
   transform: translateY(-4px);
-  border-color: rgba(149, 133, 255, 0.3);
+  border-color: rgb(0, 0, 0);
 }
 
 .strengths-section .strength-icon {
@@ -3442,7 +3446,7 @@ footer p:hover {
   height: 44px;
   margin-bottom: 22px;
 
-  color: #9585ff;
+  color: #000000;
   font-size: 20px;
 
   background: rgba(149, 133, 255, 0.08);
@@ -3949,7 +3953,7 @@ footer p:hover {
   --lamp-bulb: #d9f1ff;
 
   position: absolute;
-  top: 155px;
+  top: 100px;
   right: 35px;
 
   width: 170px;
@@ -4308,7 +4312,7 @@ footer p:hover {
 
 @media (max-width: 768px) {
   .night-lamp-container {
-    top: 135px;
+    top: 90px;
     right: 8px;
 
     transform: scale(0.75);
@@ -4318,7 +4322,7 @@ footer p:hover {
 /* LAMP ON - GOLDEN LIGHT */
 
 .night-lamp-container.is-on {
-  --lamp-accent: #ec931f;
-  --lamp-glow: rgba(230, 184, 92, 0.42);
-  --lamp-bulb: #fff0c2;
+  --lamp-accent: #ffbb28c4;
+  --lamp-glow: rgba(212, 169, 48, 0.925);
+  --lamp-bulb: #ffffff;
 }
