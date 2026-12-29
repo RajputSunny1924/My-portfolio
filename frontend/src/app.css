@@ -3171,6 +3171,12 @@ footer p:hover {
   .main-navbar .navbar-toggle {
     display: block;
   }
+  @media (max-width: 768px) {
+    .main-navbar {
+      padding-left: 12px;
+      padding-right: 12px;
+    }
+  }
 
   .main-navbar .nav-links {
     position: absolute;
@@ -4288,6 +4294,20 @@ footer p:hover {
 .lamp-pull:active {
   cursor: grabbing;
   transform: translateY(5px);
+}
+
+/* MOBILE LAMP TOUCH FIX */
+
+.lamp-pull {
+  touch-action: none;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+.lamp-pull::after {
+  content: "";
+  position: absolute;
+  inset: -12px;
 }
 
 /* Wooden handle highlight */
