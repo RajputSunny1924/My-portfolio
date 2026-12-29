@@ -1,8 +1,8 @@
-import SEO from "./components/SEO";
-
-import { useEffect } from "react";
+import React, { useEffect } from "react";
 import { Routes, Route, useLocation } from "react-router-dom";
 
+import SEO from "./components/SEO";
+import NightLamp from "./components/NightLamp";
 import Services from "./components/services";
 import About from "./components/About";
 import Contact from "./components/Contact";
@@ -11,11 +11,12 @@ import Hero from "./components/Hero";
 import Navbar from "./components/Navbar";
 import Projects from "./components/Projects";
 
-// services
+// Pages
 import Offers from "./pages/offers";
 import Pricing from "./pages/pricing";
 import Terms from "./pages/terms";
 
+// Home Page
 function HomePage() {
   useEffect(() => {
     const revealItems = document.querySelectorAll("[data-reveal]");
@@ -60,6 +61,7 @@ function HomePage() {
   );
 }
 
+// Scroll To Top
 function ScrollToTop() {
   const { pathname, hash } = useLocation();
 
@@ -73,29 +75,41 @@ function ScrollToTop() {
       }
     }
 
-    window.scrollTo({ top: 0, behavior: "instant" });
+    window.scrollTo({
+      top: 0,
+      behavior: "instant",
+    });
   }, [pathname, hash]);
 
   return null;
 }
 
+// Main App
 function App() {
   return (
     <div className="portfolio-shell">
       <ScrollToTop />
+
       <Navbar />
+      <NightLamp />
 
       <Routes>
         <Route path="/" element={<HomePage />} />
+
         <Route path="/offers" element={<Offers />} />
+
         <Route path="/pricing" element={<Pricing />} />
+
         <Route path="/terms" element={<Terms />} />
+
         <Route
           path="*"
           element={
             <main className="container offers-empty">
               <h1>Page Not Found</h1>
+
               <p>The page you are looking for does not exist.</p>
+
               <a href="/" className="btn btn-primary">
                 Return to Homepage
               </a>

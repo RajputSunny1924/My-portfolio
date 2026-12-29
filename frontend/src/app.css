@@ -74,6 +74,35 @@
   --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
 }
 
+/* GOLDEN THEME */
+[data-theme="golden"] {
+  --bg-primary: #100d08;
+  --bg-secondary: #19130b;
+  --bg-card: #21190e;
+  --bg-card-hover: #2b2011;
+  --bg-input: #19140d;
+
+  --text-primary: #fff5df;
+  --text-secondary: #d0bd98;
+  --text-muted: #a99572;
+
+  --accent-primary: #e6b85c;
+  --accent-secondary: #c58b32;
+  --accent-hover: #f0c875;
+  --accent-soft: rgba(230, 184, 92, 0.12);
+
+  --border-primary: rgba(230, 184, 92, 0.12);
+  --border-strong: rgba(230, 184, 92, 0.22);
+  --border-hover: rgba(230, 184, 92, 0.4);
+
+  --glass-bg: rgba(230, 184, 92, 0.05);
+  --glass-bg-hover: rgba(230, 184, 92, 0.09);
+  --glass-border: rgba(230, 184, 92, 0.15);
+  --glass-accent-bg: rgba(230, 184, 92, 0.18);
+  --glass-accent-bg-hover: rgba(230, 184, 92, 0.28);
+  --glass-accent-border: rgba(230, 184, 92, 0.5);
+}
+
 @media (min-width: 651px) {
   :root {
     --header-h: 82px;
@@ -1243,186 +1272,6 @@ nav h2 {
   border: 1px solid rgba(255, 255, 255, 0.08);
 }
 
-.service-highlights {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 22px;
-  margin-top: 28px;
-}
-
-.service-highlight {
-  display: flex;
-  align-items: center;
-  gap: 9px;
-  color: var(--text-secondary);
-  font-size: 13px;
-  transition: 0.3s ease;
-}
-
-.service-highlight svg {
-  font-size: 18px;
-  color: #a78bfa;
-  transition: 0.3s ease;
-}
-
-.service-highlight:hover {
-  color: #fff;
-  transform: translateY(-3px);
-}
-
-.service-highlight:hover svg {
-  color: #c4b5fd;
-  filter: drop-shadow(0 0 6px rgba(167, 139, 250, 0.5));
-}
-
-@media (max-width: 600px) {
-  .service-highlights {
-    gap: 15px;
-    flex-direction: column;
-  }
-}
-
-/* =====================================
-   MINIMAL TECH STACK
-===================================== */
-
-.tech-stack-row:hover {
-  padding-left: 8px;
-}
-
-/* Category */
-
-.tech-stack-number {
-  color: var(--accent-primary);
-  font-size: 12px;
-  font-weight: 600;
-  letter-spacing: 0.08em;
-}
-
-.tech-stack-category h3 {
-  font-size: 17px;
-  font-weight: 500;
-  letter-spacing: -0.02em;
-  color: var(--text-primary);
-}
-
-/* Technologies */
-
-.tech-stack-items span {
-  position: relative;
-
-  color: var(--text-secondary);
-  font-size: 14px;
-  font-weight: 400;
-
-  transition:
-    color 0.25s ease,
-    transform 0.25s ease;
-}
-
-.tech-stack-items span:hover {
-  color: var(--accent-primary);
-  transform: translateY(-2px);
-}
-
-/* Mobile */
-
-@media (max-width: 650px) {
-  .tech-stack-category h3 {
-    font-size: 16px;
-  }
-
-  .tech-stack-items span {
-    font-size: 13px;
-  }
-}
-
-/* ==============================
-   TECH STACK SECTION
-================================ */
-
-.tech-category {
-  padding-bottom: 25px;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-}
-
-.tech-category-heading {
-  font-size: 15px;
-  font-weight: 600;
-  color: var(--text-secondary);
-  margin-bottom: 22px;
-  letter-spacing: 1px;
-  text-transform: uppercase;
-}
-
-.tech-icons {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 28px;
-}
-
-.tech-icon-item {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  padding: 10px 14px;
-  border-radius: 10px;
-  transition: all 0.3s ease;
-  cursor: default;
-}
-
-.tech-brand-icon {
-  font-size: 27px;
-  color: var(--icon-color, #ffffff);
-  transition:
-    transform 0.3s ease,
-    filter 0.3s ease;
-}
-
-.tech-icon-item span {
-  font-size: 14px;
-  color: var(--text-primary);
-  font-weight: 500;
-}
-
-/* Hover Effect */
-
-.tech-icon-item:hover {
-  background: rgba(255, 255, 255, 0.05);
-  transform: translateY(-4px);
-}
-
-.tech-icon-item:hover .tech-brand-icon {
-  transform: scale(1.15);
-  filter: drop-shadow(0 0 8px currentColor);
-}
-
-/* ==============================
-   MOBILE RESPONSIVE
-================================ */
-
-@media (max-width: 768px) {
-  .tech-icons {
-    gap: 12px;
-  }
-
-  .tech-icon-item {
-    padding: 9px 10px;
-    gap: 8px;
-  }
-
-  .tech-brand-icon {
-    font-size: 23px;
-  }
-
-  .tech-icon-item span {
-    font-size: 12px;
-  }
-
-  .tech-category-heading {
-    font-size: 13px;
-  }
-}
 /* BACKGROUND IMAGE */
 
 .about-bg-image {
@@ -4083,4 +3932,393 @@ footer p:hover {
   .contact-layout .project-inquiry-heading h3 {
     font-size: 25px;
   }
+}
+
+/* css for night lamp */
+
+/* =========================================
+   PREMIUM NIGHT LAMP
+========================================= */
+/* ==========================================
+   PREMIUM VINTAGE MODERN WALL LAMP
+========================================== */
+
+.night-lamp-container {
+  --lamp-accent: #36aaff;
+  --lamp-glow: rgba(25, 140, 255, 0.32);
+  --lamp-bulb: #d9f1ff;
+
+  position: absolute;
+  top: 155px;
+  right: 35px;
+
+  width: 170px;
+  height: 270px;
+
+  z-index: 1000;
+  pointer-events: none;
+}
+
+/* ==========================================
+   1. AMBIENT WALL GLOW
+========================================== */
+
+.lamp-aura {
+  position: absolute;
+
+  top: 35px;
+  right: -65px;
+
+  width: 250px;
+  height: 250px;
+
+  background: radial-gradient(ellipse, var(--lamp-glow) 0%, transparent 70%);
+
+  filter: blur(15px);
+
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* ==========================================
+   2. WALL MOUNTING PLATE
+========================================== */
+
+.lamp-wall-mount {
+  position: absolute;
+
+  top: 8px;
+  right: 4px;
+
+  width: 48px;
+  height: 100px;
+
+  border-radius: 17px;
+
+  background: linear-gradient(
+    100deg,
+    #090b10,
+    #272a31 30%,
+    #111318 70%,
+    #050608
+  );
+
+  border: 2px solid #41434a;
+
+  box-shadow:
+    inset 2px 0 5px rgba(255, 255, 255, 0.12),
+    4px 6px 15px rgba(0, 0, 0, 0.65);
+
+  z-index: 2;
+}
+
+/* Mounting screws */
+
+.mount-screw {
+  position: absolute;
+
+  left: 17px;
+
+  width: 8px;
+  height: 8px;
+
+  border-radius: 50%;
+
+  background: radial-gradient(circle at 30% 30%, #d9b47c, #614323 70%, #17100a);
+
+  box-shadow: 0 1px 3px #000;
+}
+
+.screw-top {
+  top: 12px;
+}
+
+.screw-bottom {
+  bottom: 12px;
+}
+
+/* ==========================================
+   3. CURVED METALLIC ARM
+========================================== */
+
+.lamp-arm {
+  position: absolute;
+
+  top: 13px;
+  right: 39px;
+
+  width: 82px;
+  height: 65px;
+
+  border-top: 5px solid #9b754b;
+  border-right: 5px solid #765333;
+
+  border-radius: 0 48px 0 0;
+
+  filter: drop-shadow(2px 3px 3px rgba(0, 0, 0, 0.6));
+
+  z-index: 3;
+}
+
+/* Arm metallic highlight */
+
+.lamp-arm::before {
+  content: "";
+
+  position: absolute;
+
+  top: -5px;
+  right: 0;
+
+  width: 78px;
+  height: 3px;
+
+  border-radius: 10px;
+
+  background: linear-gradient(90deg, transparent, #d4b17b, #8a623e);
+}
+
+/* Arm joint */
+
+.arm-joint {
+  position: absolute;
+
+  top: -10px;
+  right: -8px;
+
+  width: 17px;
+  height: 17px;
+
+  border-radius: 50%;
+
+  background: radial-gradient(circle at 30% 25%, #c6a276, #302116 75%);
+
+  border: 2px solid #8c6844;
+}
+
+/* ==========================================
+   4. LAMP SHADE
+========================================== */
+
+.lamp-shade {
+  position: absolute;
+
+  top: 67px;
+  right: 31px;
+
+  width: 125px;
+  height: 65px;
+
+  background: linear-gradient(
+    110deg,
+    #090a0d 0%,
+    #25262a 25%,
+    #101114 60%,
+    #050608 100%
+  );
+
+  clip-path: polygon(28% 0, 72% 0, 91% 40%, 100% 85%, 0 85%, 9% 40%);
+
+  filter: drop-shadow(0 5px 5px rgba(0, 0, 0, 0.7));
+
+  z-index: 4;
+}
+
+/* Metallic shade highlight */
+
+.lamp-shade::before {
+  content: "";
+
+  position: absolute;
+
+  top: 3px;
+  left: 35px;
+
+  width: 35px;
+  height: 30px;
+
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.15), transparent);
+
+  border-radius: 50%;
+}
+
+/* Golden lower rim */
+
+.lamp-shade::after {
+  content: "";
+
+  position: absolute;
+
+  bottom: 5px;
+  left: 0;
+
+  width: 100%;
+  height: 8px;
+
+  background: linear-gradient(180deg, #e0b66f, #8c6237, #3d2919);
+
+  border-radius: 50%;
+
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.6);
+}
+
+/* ==========================================
+   5. INNER REFLECTOR
+========================================== */
+
+.lamp-reflector {
+  position: absolute;
+
+  left: 50%;
+  bottom: 6px;
+
+  transform: translateX(-50%);
+
+  width: 90px;
+  height: 14px;
+
+  border-radius: 50%;
+
+  background: linear-gradient(180deg, #d7ad72, #6f4829, #17100b);
+
+  z-index: 2;
+}
+
+/* ==========================================
+   6. GLOWING BULB
+========================================== */
+
+.lamp-bulb {
+  position: absolute;
+
+  left: 50%;
+  bottom: -17px;
+
+  transform: translateX(-50%);
+
+  width: 29px;
+  height: 34px;
+
+  border-radius: 50% 50% 45% 45%;
+
+  background: radial-gradient(
+    circle at 35% 30%,
+    #ffffff 0%,
+    var(--lamp-bulb) 45%,
+    #a9dfff 100%
+  );
+
+  box-shadow:
+    0 0 8px var(--lamp-bulb),
+    0 0 22px var(--lamp-glow),
+    0 0 45px var(--lamp-glow);
+
+  z-index: 5;
+}
+
+/* ==========================================
+   7. HANGING PULL ROPE
+========================================== */
+
+.lamp-rope {
+  position: absolute;
+
+  top: 115px;
+  right: 8px;
+
+  width: 4px;
+  height: 112px;
+
+  background: repeating-linear-gradient(
+    180deg,
+    #e4bd80 0px,
+    #a97943 2px,
+    #d5a66a 4px
+  );
+
+  border-radius: 10px;
+
+  box-shadow: 1px 2px 4px rgba(0, 0, 0, 0.6);
+
+  z-index: 6;
+
+  pointer-events: auto;
+}
+
+/* ==========================================
+   8. WOODEN PULL HANDLE
+========================================== */
+
+.lamp-pull {
+  position: absolute;
+
+  bottom: -13px;
+  left: -10px;
+
+  width: 24px;
+  height: 39px;
+
+  border: 1px solid #79502e;
+
+  border-radius: 40% 40% 48% 48%;
+
+  background: linear-gradient(
+    90deg,
+    #442512,
+    #fabb33 35%,
+    #8c5428 75%,
+    #3b2010
+  );
+
+  box-shadow:
+    inset 2px 0 4px rgba(255, 255, 255, 0.2),
+    2px 4px 8px rgba(0, 0, 0, 0.6);
+
+  cursor: grab;
+
+  pointer-events: auto;
+
+  transition: transform 0.2s ease;
+}
+
+.lamp-pull:active {
+  cursor: grabbing;
+  transform: translateY(5px);
+}
+
+/* Wooden handle highlight */
+
+.lamp-pull span {
+  position: absolute;
+
+  top: 6px;
+  left: 6px;
+
+  width: 4px;
+  height: 18px;
+
+  border-radius: 10px;
+
+  background: rgba(255, 225, 180, 0.35);
+}
+
+/* ==========================================
+   9. MOBILE RESPONSIVENESS
+========================================== */
+
+@media (max-width: 768px) {
+  .night-lamp-container {
+    top: 135px;
+    right: 8px;
+
+    transform: scale(0.75);
+    transform-origin: top right;
+  }
+}
+/* LAMP ON - GOLDEN LIGHT */
+
+.night-lamp-container.is-on {
+  --lamp-accent: #ec931f;
+  --lamp-glow: rgba(230, 184, 92, 0.42);
+  --lamp-bulb: #fff0c2;
 }
