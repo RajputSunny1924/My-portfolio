@@ -73,39 +73,37 @@
   --transition: 0.3s ease;
   --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
 }
-
-/* GOLDEN THEME */
 [data-theme="golden"] {
-  /* Surfaces */
+  /* BACKGROUND COLORS */
   --bg-primary: #ffffff;
-  --bg-secondary: #ffffff;
+  --bg-secondary: #f8f8f8;
   --bg-card: #ffffff;
-  --bg-card-hover: #f5f5f5;
-  --bg-input: #000000;
+  --bg-card-hover: #f1f1f1;
+  --bg-input: #ffffff;
 
-  /* Text */
-  --text-primary: #000000;
-  --text-secondary: #000000;
-  --text-muted: #000000;
+  /* TEXT COLORS */
+  --text-primary: #111111;
+  --text-secondary: #333333;
+  --text-muted: #666666;
 
-  /* Accent */
+  /* ACCENT COLORS */
   --accent-primary: #000000;
-  --accent-secondary: #000000;
-  --accent-hover: #cac3c3;
-  --accent-soft: rgb(0, 0, 0);
+  --accent-secondary: #222222;
+  --accent-hover: #444444;
+  --accent-soft: rgba(0, 0, 0, 0.06);
 
-  /* Borders */
-  --border-primary: rgb(0, 0, 0);
-  --border-strong: rgb(0, 0, 0);
-  --border-hover: rgba(136, 103, 103, 0.55);
+  /* BORDER COLORS */
+  --border-primary: rgba(0, 0, 0, 0.12);
+  --border-strong: rgba(0, 0, 0, 0.75);
+  --border-hover: rgba(0, 0, 0, 0.45);
 
-  /* Glass */
+  /* GLASS EFFECT */
   --glass-bg: rgba(255, 255, 255, 0.75);
   --glass-bg-hover: rgba(255, 255, 255, 0.95);
   --glass-border: rgba(0, 0, 0, 0.12);
-  --glass-accent-bg: rgba(0, 0, 0, 0.05);
-  --glass-accent-bg-hover: rgb(231, 231, 231);
-  --glass-accent-border: rgb(0, 0, 0);
+  --glass-accent-bg: rgba(0, 0, 0, 0.04);
+  --glass-accent-bg-hover: rgba(0, 0, 0, 0.09);
+  --glass-accent-border: rgba(0, 0, 0, 0.35);
 }
 @media (min-width: 651px) {
   :root {
@@ -3434,7 +3432,7 @@ footer p:hover {
 .strengths-section .strength-card {
   padding: 28px;
 
-  border: 1px solid rgb(219, 221, 230);
+  border: 1px solid rgb(0, 0, 0);
   border-radius: 18px;
 
   transition:
@@ -3981,7 +3979,7 @@ footer p:hover {
   position: absolute;
 
   top: 35px;
-  right: -20px;
+  right: -12px;
 
   width: 250px;
   height: 250px;
@@ -4337,7 +4335,7 @@ footer p:hover {
 @media (max-width: 768px) {
   .night-lamp-container {
     top: 90px;
-    right: 8px;
+    right: 6px;
 
     transform: scale(0.75);
     transform-origin: top right;
