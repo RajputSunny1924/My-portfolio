@@ -4348,3 +4348,17 @@ footer p:hover {
   --lamp-glow: rgba(212, 169, 48, 0.925);
   --lamp-bulb: #ffffff;
 }
+/* MOBILE LAMP - HORIZONTAL OVERFLOW FIX */
+
+@media (max-width: 768px) {
+  .night-lamp-container .lamp-aura {
+    right: 0;
+  }
+}
+/* FIX: NIGHT LAMP MOBILE OVERFLOW */
+
+@media (max-width: 768px) {
+  .night-lamp-container .lamp-pull::after {
+    inset: -12px 0 -12px -12px;
+  }
+}
